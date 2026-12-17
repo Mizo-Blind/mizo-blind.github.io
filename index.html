@@ -1,0 +1,240 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mizo Blind - Accessible Software & Tools</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Screen reader skip link */
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 8px 16px;
+      z-index: 100;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skip-link:focus {
+      top: 0;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: 1.75rem;
+    }
+
+    .site-tagline {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 2rem 0;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      margin-top: 0;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 0.5rem;
+      margin-right: 0.5rem;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background-color: var(--primary-hover);
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
+    .btn-secondary {
+      background-color: #334155;
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus {
+      background-color: #1e293b;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul.features {
+      padding-left: 1.25rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <h1 class="site-title">Mizo Blind</h1>
+      <p class="site-tagline">Accessible Windows software and tools built for screen reader users.</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#pdf-reader">Mizo Blind PDF Reader</a></li>
+          <li><a href="#more-projects">More Projects</a></li>
+          <li><a href="#contact">Feedback &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Featured App Section -->
+    <section id="pdf-reader" aria-labelledby="pdf-reader-heading">
+      <h2 id="pdf-reader-heading">Mizo Blind PDF Reader</h2>
+      <p class="meta">Latest Version: 1.2.0 &bull; Platform: Windows 10 / 11 (64-bit) &bull; Offline Desktop App</p>
+      <p>
+        Mizo Blind PDF Reader is a free, completely offline Windows application designed to read scanned PDFs
+        with high accuracy using built-in OCR. It is built specifically for keyboard navigation and screen readers
+        such as NVDA.
+      </p>
+
+      <h3>Key Features</h3>
+      <ul class="features">
+        <li><strong>Offline OCR:</strong> Built-in Tesseract OCR engine (no separate installation required).</li>
+        <li><strong>Layout Preservation:</strong> Keeps scanned text readable line by line with Mizo character correction.</li>
+        <li><strong>Bilingual Interface:</strong> Switch easily between Mizo and English inside the app.</li>
+        <li><strong>Word Export:</strong> Save recognized text directly as a Microsoft Word (.docx) document.</li>
+        <li><strong>Accessible Navigation:</strong> Full keyboard support with Alt-key shortcuts and uncluttered Tab order.</li>
+        <li><strong>Automatic Updates:</strong> Check for and install new versions directly from the app.</li>
+      </ul>
+
+      <h3>Download</h3>
+      <p>Download the All-in-One installer below (includes Tesseract OCR):</p>
+      <a class="btn" href="https://github.com/Mizo-Blind/mizo-blind-pdf-reader/releases/latest/download/MizoBlindPDFReader_Setup.exe">
+        Download Latest Installer (.exe)
+      </a>
+      <a class="btn btn-secondary" href="https://github.com/Mizo-Blind/mizo-blind-pdf-reader/releases">
+        View Release Notes
+      </a>
+    </section>
+
+    <!-- More Projects Section (Easy to expand later) -->
+    <section id="more-projects" aria-labelledby="more-projects-heading">
+      <h2 id="more-projects-heading">More Projects &amp; Resources</h2>
+      <p>Additional accessible tools, guides, and updates will be added here in the future.</p>
+
+      <!--
+        HOW TO ADD A NEW APP OR RESOURCE LATER:
+        Copy the block below, remove the comment tags, and edit the details.
+
+        <article>
+          <h3>Your New App or Tool Name</h3>
+          <p class="meta">Version 1.0.0 &bull; Windows</p>
+          <p>Short description of what this tool does.</p>
+          <a class="btn" href="https://example.com/download-link">Download</a>
+        </article>
+      -->
+    </section>
+
+    <!-- Contact / Feedback Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Feedback &amp; Contact</h2>
+      <p>
+        Have a suggestion, found a bug, or want to share feedback? You can email us directly or report an issue on GitHub.
+      </p>
+      <a class="btn" href="mailto:kimjunior6145@gmail.com">
+        Email Us (kimjunior6145@gmail.com)
+      </a>
+      <a class="btn btn-secondary" href="https://github.com/Mizo-Blind/mizo-blind-pdf-reader/issues">
+        Report an Issue on GitHub
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mizo Blind. All rights reserved.</p>
+    </div>
+  </footer>
+</body>  
+</html>
